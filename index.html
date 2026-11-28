@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert_Rename_DragDrop</title>
+    <meta name="description" content="Rename the EXE to choose the output format. Drag and drop images to convert. Portable and lightweight.">
+    
+    <!-- Social Share Tags (OG) -->
+    <meta property="og:title" content="Convert_Rename_DragDrop">
+    <meta property="og:image" content="https://clsshizhuoyu.github.io/Convert_Rename_DragDrop/demo.png">
+    
+    <style>
+        :root {
+            --primary: #2ea44f;
+            --primary-hover: #2c974b;
+            --bg: #ffffff;
+            --text: #24292f;
+            --text-light: #57606a;
+            --border: #d0d7de;
+            --card-bg: #f6f8fa;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+        
+        /* Nav & Language Toggle */
+        nav { display: flex; justify-content: flex-end; padding: 20px 0; font-size: 14px; align-items: center; }
+        .lang-btn { background: none; border: none; color: var(--text-light); cursor: pointer; font-size: 14px; font-weight: 500; padding: 4px 8px; margin-left: 8px; border-radius: 6px; transition: all 0.2s; }
+        .lang-btn:hover { background-color: var(--card-bg); color: var(--text); }
+        .lang-btn.active { font-weight: 700; color: var(--text); background-color: var(--card-bg); }
+        .nav-divider { color: var(--border); margin: 0 4px; }
+
+        /* Header */
+        header { text-align: center; padding: 40px 0 60px; }
+        .badge-group { display: flex; justify-content: center; gap: 8px; margin-bottom: 24px; }
+        .badge { display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12px; font-weight: 600; background-color: var(--card-bg); color: var(--text-light); border: 1px solid var(--border); text-decoration: none; }
+        .badge:hover { border-color: #8c959f; }
+        h1 { font-size: 48px; font-weight: 800; letter-spacing: -1px; margin-bottom: 16px; }
+        h1 span { color: var(--primary); }
+        .subtitle { font-size: 20px; color: var(--text-light); margin-bottom: 32px; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; font-size: 16px; font-weight: 600; color: #fff; background-color: var(--primary); border-radius: 8px; text-decoration: none; transition: background-color 0.2s; box-shadow: 0 4px 12px rgba(46, 164, 79, 0.2); }
+        .btn:hover { background-color: var(--primary-hover); }
+        .btn-secondary { background-color: transparent; color: var(--text); border: 1px solid var(--border); box-shadow: none; margin-left: 12px; }
+        .btn-secondary:hover { background-color: var(--card-bg); }
+        
+        /* Demo Section */
+        .demo-section { text-align: center; margin-bottom: 60px; }
+        .demo-title { font-size: 14px; color: var(--text-light); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; font-weight: 600; }
+        .demo-gif { width: 80%; border-radius: 12px; margin: 0 auto 40px; display: block; border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(0,0,0,0.08);}
+        .demo-png { width: 60%; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin: 0 auto; display: block;}
+
+        /* Features Grid */
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-bottom: 60px; }
+        .feature-card { background-color: var(--card-bg); padding: 24px; border-radius: 12px; border: 1px solid var(--border); }
+        .feature-card h3 { font-size: 18px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+        .feature-card p { font-size: 15px; color: var(--text-light); }
+
+        /* Formats */
+        .formats-section { text-align: center; margin-bottom: 80px; }
+        .formats-section h2 { font-size: 28px; margin-bottom: 24px; }
+        .format-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+        .format-tag { background-color: #fff; border: 1px solid var(--border); padding: 8px 16px; border-radius: 20px; font-family: monospace; font-size: 14px; font-weight: 500; }
+
+        /* Footer */
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border); color: var(--text-light); font-size: 14px; }
+        footer a { color: var(--text-light); text-decoration: none; margin: 0 8px; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 32px; }
+            .subtitle { font-size: 16px; }
+            .btn { width: 100%; margin-bottom: 12px; }
+            .btn-secondary { margin-left: 0; }
+            .badge-group { flex-wrap: wrap; }
+            .demo-gif { width: 100%; }
+            .demo-png { width: 90%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Top Navigation -->
+        <nav>
+            <button class="lang-btn" onclick="setLanguage('en')" id="btn-en">English</button>
+            <span class="nav-divider">|</span>
+            <button class="lang-btn" onclick="setLanguage('zh')" id="btn-zh">简体中文</button>
+        </nav>
+
+        <!-- Header -->
+        <header>
+            <div class="badge-group">
+                <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases" class="badge">Release</a>
+                <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/blob/main/LICENSE" class="badge">License: MIT</a>
+                <span class="badge">Platform: Windows</span>
+            </div>
+            <h1>Convert<span>_</span>Rename<span>_</span>DragDrop</h1>
+            <p class="subtitle" data-i18n="subtitle">Rename the EXE to choose the format. Drag & Drop. Done.</p>
+            
+            <!-- Download Buttons -->
+            <div>
+                <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases/latest/download/converter.exe" class="btn">
+                    <svg style="width:20px;height:20px;margin-right:8px;" fill="currentColor" viewBox="0 0 16 16"><path d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z"></path><path d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.749.749 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06l1.97 1.969Z"></path></svg>
+                    <span data-i18n="btn_download">Download converter.exe</span>
+                </a>
+                <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop" class="btn btn-secondary" data-i18n="btn_source">View Source</a>
+            </div>
+        </header>
+
+        <!-- Demo Section -->
+        <div class="demo-section">
+            <div class="demo-title" data-i18n="demo_process">Conversion Process</div>
+            <img src="./demo.gif" class="demo-gif" alt="Conversion Process" onerror="this.style.display='none'">
+            
+            <div class="demo-title" data-i18n="demo_result">Conversion Result</div>
+            <img src="./demo.png" class="demo-png" alt="Conversion Result" onerror="this.src='https://via.placeholder.com/800x400?text=demo.png+not+found';">
+        </div>
+
+        <!-- Features -->
+        <div class="features">
+            <div class="feature-card">
+                <h3 data-i18n="feat1_title">🪄 Rename to Convert</h3>
+                <p data-i18n="feat1_desc">Rename converter.exe to png.exe, drop your images, and instantly get PNGs.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="feat2_title">🖱️ Drag and Drop</h3>
+                <p data-i18n="feat2_desc">No installation required. Drop files onto the EXE icon to batch process them in the same folder.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="feat3_title">🚀 Portable & Lightweight</h3>
+                <p data-i18n="feat3_desc">Single executable file. No registry writes, no background processes, works perfectly offline.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="feat4_title">🖼️ Wide Compatibility</h3>
+                <p data-i18n="feat4_desc">Supports mainstream formats including modern WebP and AVIF for extreme compression.</p>
+            </div>
+        </div>
+
+        <!-- Supported Formats -->
+        <div class="formats-section">
+            <h2 data-i18n="formats_title">Supported Formats</h2>
+            <div class="format-list">
+                <span class="format-tag">.png</span>
+                <span class="format-tag">.jpg / .jpeg</span>
+                <span class="format-tag">.webp</span>
+                <span class="format-tag">.avif</span>
+                <span class="format-tag">.gif</span>
+                <span class="format-tag">.bmp</span>
+                <span class="format-tag">.tiff / .tif</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>MIT License © 2026 CLSshizhuoyu</p>
+        <p>
+            <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop">GitHub</a> | 
+            <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases">Releases</a> |
+            <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/issues">Issues</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript 多语言逻辑 -->
+    <script>
+        // 定义语言字典
+        const i18n = {
+            en: {
+                subtitle: "Rename the EXE to choose the format. Drag & Drop. Done.",
+                btn_download: "Download converter.exe",
+                btn_source: "View Source",
+                demo_process: "Conversion Process",
+                demo_result: "Conversion Result",
+                feat1_title: "🪄 Rename to Convert",
+                feat1_desc: "Rename converter.exe to png.exe, drop your images, and instantly get PNGs.",
+                feat2_title: "🖱️ Drag and Drop",
+                feat2_desc: "No installation required. Drop files onto the EXE icon to batch process them in the same folder.",
+                feat3_title: "🚀 Portable & Lightweight",
+                feat3_desc: "Single executable file. No registry writes, no background processes, works perfectly offline.",
+                feat4_title: "🖼️ Wide Compatibility",
+                feat4_desc: "Supports mainstream formats including modern WebP and AVIF for extreme compression.",
+                formats_title: "Supported Formats"
+            },
+            zh: {
+                subtitle: "改名即转格式。拖拽图片，即刻转换。",
+                btn_download: "下载最新版 converter.exe",
+                btn_source: "查看源码",
+                demo_process: "使用流程演示",
+                demo_result: "转换结果对比",
+                feat1_title: "🪄 改名即转格式",
+                feat1_desc: "把 converter.exe 改名为 png.exe，拖入图片，瞬间输出 PNG。",
+                feat2_title: "🖱️ 极简拖拽",
+                feat2_desc: "无需安装和配置，把文件拖到 exe 图标上即可批量处理，自动保存在原文件夹。",
+                feat3_title: "🚀 轻量免安装",
+                feat3_desc: "单文件绿色版，不写注册表，不捆绑任何后台进程，断网也能完美运行。",
+                feat4_title: "🖼️ 格式全覆盖",
+                feat4_desc: "支持主流图片格式互转，包括基于新一代算法的 WebP 和 AVIF，压缩率极高。",
+                formats_title: "支持的图片格式"
+            }
+        };
+
+        // 切换语言的核心函数
+        function setLanguage(lang) {
+            // 1. 替换所有带有 data-i18n 属性的元素文本
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (i18n[lang] && i18n[lang][key]) {
+                    // 如果包含代码标签(如 converter.exe)，保留原有 HTML 结构
+                    if (i18n[lang][key].includes('converter.exe') || i18n[lang][key].includes('png.exe')) {
+                        el.innerHTML = i18n[lang][key].replace(/`([^`]+)`/g, '<code>$1</code>');
+                    } else {
+                        el.innerText = i18n[lang][key];
+                    }
+                }
+            });
+
+            // 2. 更新 HTML lang 属性（有利于 SEO）
+            document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+            // 3. 更新按钮高亮状态
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-zh').classList.remove('active');
+            document.getElementById(`btn-${lang}`).classList.add('active');
+
+            // 4. 记录用户选择，下次打开自动使用
+            localStorage.setItem('preferredLang', lang);
+        }
+
+        // 页面加载时初始化语言
+        document.addEventListener('DOMContentLoaded', () => {
+            // 优先读取本地存储，其次判断浏览器语言
+            const savedLang = localStorage.getItem('preferredLang');
+            const browserLang = navigator.language.startsWith('zh') ? 'zh' : 'en';
+            const defaultLang = savedLang || browserLang;
+            
+            setLanguage(defaultLang);
+        });
+    </script>
+</body>
+</html>
