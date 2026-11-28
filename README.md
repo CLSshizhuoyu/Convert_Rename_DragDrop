@@ -10,7 +10,12 @@
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 ---
+## Demo
 
+![Conversion Process](demo.gif)
+![Conversion Result](demo.png)
+
+---
 ## What is this?
 
 **Rename2Convert** is a drag-and-drop image format converter for Windows.
