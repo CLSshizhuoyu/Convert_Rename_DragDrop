@@ -57,7 +57,7 @@ The program reads the target format from its own EXE filename:
 
 ## Download and Usage
 
-### 1. Download the [EXE](releases/latest/download/converter.exe)
+### 1. [Download the EXE](https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases/download/v1.0/converter.exe)
 
 Download `converter.exe` from:
 
