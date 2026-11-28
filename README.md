@@ -1,6 +1,6 @@
 **English** | [简体中文](README.cn.md)
 
-# Rename2Convert
+# Convert_Rename_DragDrop
 
 > Rename `converter.exe` to `png.exe`, drag an image onto it, and get a PNG in the same folder.  
 > Change the name, change the format. A portable drag-and-drop image converter for Windows.
@@ -21,7 +21,7 @@
 
 ## What is this?
 
-**Rename2Convert** is a drag-and-drop image format converter for Windows.
+**Convert_Rename_DragDrop** is a drag-and-drop image format converter for Windows.
 
 No GUI. No command line. Just:
 
