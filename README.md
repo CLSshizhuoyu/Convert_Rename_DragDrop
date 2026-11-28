@@ -11,9 +11,11 @@
 
 ---
 ## Demo
+### Process
+<img src="demo.gif" width="60%" alt="Conversion Process">
 
-![Conversion Process](demo.gif)
-![Conversion Result](demo.png)
+### Result
+<img src="demo.png" width="60%" alt="Conversion Result">
 
 ---
 ## What is this?
