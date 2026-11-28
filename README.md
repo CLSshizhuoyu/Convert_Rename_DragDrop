@@ -57,7 +57,7 @@ The program reads the target format from its own EXE filename:
 
 ## Download and Usage
 
-### 1. Download the EXE
+### 1. Download the [EXE](converter.exe)
 
 Download `converter.exe` from:
 
