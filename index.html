@@ -6,280 +6,238 @@
     <title>Convert_Rename_DragDrop</title>
     <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACpUlEQVQ4jW2TTWicVRSGn3POvd9/ZiJiO2baNFEHpNCVWhVdSIqUqlARqtCVP5iK2qBLQRfdKioodeHChSu1CxWlFIxdulK3hTYhmiKWKNWS1s5M833HxWRioF643PfCeX8u3Fe4aR1Kreo+6WJzojoD6uAr1PZdffXSt3BquH1atl+sevFpF3tfRKcARBQhAIIQCWSrSZMs/L3+5tdbnDEIrfm3kHhSVFuIgCiCogTEA0EyomftKOUzk+HQtfUbZ37YSmDVC0fQ5HNEZBxKUSBBPRJJiWQknhHJiZK6OYeX1p/7RuCRTCd6yyJxCpGtN5WtFhvXDRkEUgoSzwiSEiUj15LMi1+5crFnVs09JZo8P3IeCXRmO7xy8nXKepY/LvxG2EhIJCfTgoyCXCqy0Jositt/MknuWxCxe8be3Tu6HHvvOJPtFoPLOTs6e7h8fo2EgsxLMi3JrUXBLeTeXgsOM7gjYuy+axfH3n6ZqiixAdy5L0Ou38r+J+aY7DT0LwWWTl8k8YoiTJCQzYRo5vsfPEgo4LH5A1RZiQ1BNqCdGvvuzTnfB20MzZXe/QV//niVRCpSTT08O//GL7d1d7JjbyCaYP+ANWAOWkMqynQ3ZeXnGmmEoijp7i24dkEIxqp2Z3d+3+lF0lqIfbA+hAHEwehMhrB7KjA7HQmDQLwhRFXa00IaWZQPTnuaDH0pwi6tR87B/0sRmhEOQP8vZ/Uc/L4CwzWWJyb0bgH45JQfju5faoOMCdqAAnEstik4wt6sLjePH30nntnqwmef+mvq/q41aPBNgWb01wObZAdF6kCz8MBL9tFNZfrqYz9ozodSe083Y6uPtgFBOYfXrz50PJ793zYCfHHErfUwjxoc0Jo9RuNSs6LWLC5eCWdPnJBm+/y/I+rP9lcVEWcAAAAASUVORK5CYII=" type="image/png">
     <link rel="icon" sizes="48x48" href="data:image/png;base64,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" type="image/png">
-
+    <meta name="description" content="Rename the EXE to choose the output format. Drag and drop images to convert. Portable and lightweight.">
+    
+    <!-- Social Share Tags (OG) -->
+    <meta property="og:title" content="Convert_Rename_DragDrop">
+    <meta property="og:image" content="https://clsshizhuoyu.github.io/Convert_Rename_DragDrop/demo.png">
+    
     <style>
         :root {
-            --bg-main: #0D1117;
-            --bg-card: #161B22;
-            --bg-hover: #21262d;
-            --border-color: #30363D;
-            --text-primary: #F0F6FC;
-            --text-secondary: #C9D1D9;
-            --text-muted: #8B949E;
-            --primary: #2ea44f;
-            --primary-hover: #2c974b;
+            --primary: #238636;
+            --primary-hover: #2ea043;
+            --bg: #0D1117;
+            --text: #ffffff;
+            --text-light: #c9d1d9;
+            --border: #30363d;
+            --card-bg: #161B22;
         }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-            background-color: var(--bg-main);
-            color: var(--text-secondary);
-            margin: 0;
-            padding: 0;
-            min-height: 100vh;
-        }
-
-        /* 目录基础样式 */
-        .sidebar {
-            background-color: var(--bg-card);
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-            position: relative;
-            border-right: 1px solid var(--border-color);
-        }
-        .sidebar-wrapper {
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-        }
-        .sidebar-wrapper::-webkit-scrollbar { display: none; }
-        .sidebar ul { list-style: none; padding: 0; margin: 0; white-space: nowrap; }
-        .sidebar li { display: inline-block; }
-        .sidebar a {
-            color: var(--text-primary);
-            text-decoration: none;
-            padding: 12px 20px;
-            display: block;
-            transition: background-color 0.3s, color 0.3s;
-            font-weight: 500;
-        }
-        .sidebar a:hover { background-color: var(--bg-hover); color: var(--primary); }
-
-        /* 滚动箭头提示 */
-        .scroll-indicator {
-            position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
-            color: var(--text-secondary); font-size: 16px; pointer-events: none;
-            opacity: 0.7; animation: pulse 1.5s infinite;
-        }
-        @keyframes pulse { 0% { opacity: 0.4; } 30% { opacity: 1; } 100% { opacity: 0.4; } }
-
-        /* 主内容区域 */
-        .main-content { padding: 20px; }
-        .container {
-            background-color: var(--bg-card);
-            border-radius: 10px;
-            border: 1px solid var(--border-color);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-            padding: 40px;
-            width: 100%;
-            max-width: 800px;
-            margin: 0 auto 30px;
-            box-sizing: border-box;
-        }
-
-        /* 顶部语言切换 */
-        .lang-switch {
-            display: flex; justify-content: flex-end; gap: 10px; margin-bottom: -10px;
-        }
-        .lang-btn {
-            background: none; border: 1px solid var(--border-color); color: var(--text-secondary);
-            padding: 4px 12px; border-radius: 6px; cursor: pointer; font-size: 14px;
-            transition: all 0.2s;
-        }
-        .lang-btn:hover { background: var(--bg-hover); color: var(--text-primary); }
-        .lang-btn.active { background: var(--text-primary); color: var(--bg-main); border-color: var(--text-primary); font-weight: bold; }
-
-        h1, h2 { color: var(--text-primary); margin-top: 0; }
-        h1 { font-size: 32px; margin-bottom: 10px; }
-        h2 { font-size: 24px; margin-top: 30px; margin-bottom: 15px; }
-        p, ul { line-height: 1.6; margin-bottom: 15px; color: var(--text-secondary); }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { color-scheme: dark; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; }
+        .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
         
-        a { color: #58A6FF; text-decoration: none; }
-        a:hover { text-decoration: underline; }
+        /* Nav & Language Toggle */
+        nav { display: flex; justify-content: flex-end; padding: 20px 0; font-size: 14px; align-items: center; }
+        .lang-btn { background: none; border: none; color: var(--text-light); cursor: pointer; font-size: 14px; font-weight: 500; padding: 4px 8px; margin-left: 8px; border-radius: 6px; transition: all 0.2s; }
+        .lang-btn:hover { background-color: var(--card-bg); color: #ffffff; }
+        .lang-btn.active { font-weight: 700; color: #ffffff; background-color: var(--card-bg); }
+        .nav-divider { color: var(--border); margin: 0 4px; }
 
-        /* 按钮样式 */
-        .btn-group { margin-top: 24px; display: flex; gap: 16px; flex-wrap: wrap; }
-        .btn {
-            display: inline-flex; align-items: center; justify-content: center;
-            background-color: var(--primary); color: white;
-            padding: 12px 24px; border-radius: 8px; font-weight: 600;
-            text-decoration: none; transition: background-color 0.2s; border: none;
-        }
-        .btn:hover { background-color: var(--primary-hover); text-decoration: none; }
-        .btn-secondary {
-            background-color: transparent; color: var(--text-primary);
-            border: 1px solid var(--border-color);
-        }
-        .btn-secondary:hover { background-color: var(--bg-hover); }
+        /* Header */
+        header { text-align: center; padding: 40px 0 60px; }
+        .badge-group { display: flex; justify-content: center; gap: 8px; margin-bottom: 24px; }
+        .badge { display: inline-block; padding: 4px 8px; border-radius: 6px; font-size: 12px; font-weight: 600; background-color: var(--card-bg); color: var(--text-light); border: 1px solid var(--border); text-decoration: none; }
+        .badge:hover { border-color: #8c959f; color: #ffffff; }
+        h1 { font-size: 48px; font-weight: 800; letter-spacing: -1px; margin-bottom: 16px; color: #ffffff; }
+        h1 span { color: var(--primary-hover); }
+        .subtitle { font-size: 20px; color: var(--text-light); margin-bottom: 32px; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; font-size: 16px; font-weight: 600; color: #fff; background-color: var(--primary); border-radius: 8px; text-decoration: none; transition: background-color 0.2s; box-shadow: 0 4px 12px rgba(35, 134, 54, 0.25); }
+        .btn:hover { background-color: var(--primary-hover); }
+        .btn-secondary { background-color: transparent; color: var(--text); border: 1px solid var(--border); box-shadow: none; margin-left: 12px; }
+        .btn-secondary:hover { background-color: var(--card-bg); }
+        
+        /* Demo Section */
+        .demo-section { text-align: center; margin-bottom: 60px; }
+        .demo-title { font-size: 14px; color: var(--text-light); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; font-weight: 600; }
+        .demo-gif { width: 80%; border-radius: 12px; margin: 0 auto 40px; display: block; border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(0,0,0,0.45);}
+        .demo-png { width: 60%; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 4px 12px rgba(0,0,0,0.35); margin: 0 auto; display: block;}
 
-        /* 演示图片 */
-        .demo-img { 
-            width: 100%; max-width: 100%; border-radius: 8px; border: 1px solid var(--border-color); 
-            margin-bottom: 20px; display: block;
-        }
-        .demo-small { width: 70%; margin: 0 auto 20px; }
+        /* Features Grid */
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; margin-bottom: 60px; }
+        .feature-card { background-color: var(--card-bg); padding: 24px; border-radius: 12px; border: 1px solid var(--border); }
+        .feature-card h3 { font-size: 18px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; color: #ffffff; }
+        .feature-card p { font-size: 15px; color: var(--text-light); }
 
-        /* 格式标签 */
-        .format-list { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
-        .format-tag {
-            background-color: var(--bg-main); border: 1px solid var(--border-color);
-            padding: 6px 14px; border-radius: 20px; font-family: monospace; font-size: 14px;
-            color: var(--text-primary);
-        }
+        /* Formats */
+        .formats-section { text-align: center; margin-bottom: 80px; }
+        .formats-section h2 { font-size: 28px; margin-bottom: 24px; color: #ffffff; }
+        .format-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+        .format-tag { background-color: var(--card-bg); border: 1px solid var(--border); padding: 8px 16px; border-radius: 20px; font-family: monospace; font-size: 14px; font-weight: 500; color: var(--text); }
 
-        /* 宽屏样式 */
-        @media (min-width: 768px) {
-            body { display: flex; padding-top: 0; }
-            .sidebar { width: 220px; height: 100vh; position: sticky; top: 0; }
-            .sidebar-wrapper { overflow-x: visible; }
-            .sidebar ul { white-space: normal; }
-            .sidebar li { display: block; }
-            .scroll-indicator { display: none; }
-            .main-content { flex: 1; }
-        }
+        /* Footer */
+        footer { text-align: center; padding: 32px 0; border-top: 1px solid var(--border); color: var(--text-light); font-size: 14px; }
+        footer a { color: var(--text-light); text-decoration: none; margin: 0 8px; }
+        footer a:hover { text-decoration: underline; color: #ffffff; }
 
-        /* 竖屏样式 */
-        @media (max-width: 767px) {
-            body { padding-top: 60px; }
-            .sidebar { width: 100%; position: fixed; top: 0; left: 0; z-index: 100; height: 60px; }
-            .sidebar-wrapper, .sidebar ul, .sidebar li { height: 100%; }
-            .sidebar a { height: 100%; box-sizing: border-box; padding: 18px 20px; }
-            .container { padding: 30px 20px; }
-            .demo-small { width: 100%; }
+        @media (max-width: 600px) {
+            h1 { font-size: 32px; }
+            .subtitle { font-size: 16px; }
+            .btn { width: 100%; margin-bottom: 12px; }
+            .btn-secondary { margin-left: 0; }
+            .badge-group { flex-wrap: wrap; }
+            .demo-gif { width: 100%; }
+            .demo-png { width: 90%; }
         }
     </style>
 </head>
 <body>
 
-    <!-- 侧边栏导航 -->
-    <nav class="sidebar">
-        <div class="sidebar-wrapper">
-            <ul>
-                <li><a href="#overview" data-i18n="nav_home">🏠 Project Home</a></li>
-                <li><a href="https://clsshizhuoyu.github.io/#medal-lottery">Medal lottery 魔盒Pix</a></li>
-                <li><a href="https://clsshizhuoyu.github.io/cn">9班联盟</a></li>
-                <li><a href="https://clsshizhuoyu.github.io/ABC">ABC 篮球俱乐部</a></li>
-                <li><a href="https://www.github.com/CLSshizhuoyu/bingwallpaper">BW 必应壁纸</a></li>
-                <li><a href="https://www.github.com/CLSshizhuoyu/player">player 音乐播放器</a></li>
-                <li><a href="https://clsshizhuoyu.github.io/yh">烟花模拟器</a></li>
-            </ul>
-        </div>
-        <div class="scroll-indicator">&gt;</div>
-    </nav>
-
-    <!-- 主内容区 -->
-    <div class="main-content">
-        
-        <!-- 语言切换 -->
-        <div class="lang-switch">
+    <div class="container">
+        <!-- Top Navigation -->
+        <nav>
             <button class="lang-btn" onclick="setLanguage('en')" id="btn-en">English</button>
+            <span class="nav-divider">|</span>
             <button class="lang-btn" onclick="setLanguage('zh')" id="btn-zh">简体中文</button>
-        </div>
+        </nav>
 
-        <!-- 头部介绍 -->
-        <div class="container" id="overview">
-            <h1>Convert_Rename_DragDrop</h1>
-            <p data-i18n="subtitle">Rename the EXE to choose the format. Drag & Drop. Done.</p>
+        <!-- Header -->
+        <header>
+            <div class="badge-group">
+                <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases" class="badge">Release</a>
+                <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/blob/main/LICENSE" class="badge">License: MIT</a>
+                <span class="badge">Platform: Windows</span>
+            </div>
+            <h1>Convert<span>_</span>Rename<span>_</span>DragDrop</h1>
+            <p class="subtitle" data-i18n="subtitle">Rename the EXE to choose the format. Drag & Drop. Done.</p>
             
-            <div class="btn-group">
+            <!-- Download Buttons -->
+            <div>
                 <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases/latest/download/converter.exe" class="btn">
+                    <svg style="width:20px;height:20px;margin-right:8px;" fill="currentColor" viewBox="0 0 16 16"><path d="M2.75 14A1.75 1.75 0 0 1 1 12.25v-2.5a.75.75 0 0 1 1.5 0v2.5c0 .138.112.25.25.25h10.5a.25.25 0 0 0 .25-.25v-2.5a.75.75 0 0 1 1.5 0v2.5A1.75 1.75 0 0 1 13.25 14Z"></path><path d="M7.25 7.689V2a.75.75 0 0 1 1.5 0v5.689l1.97-1.969a.749.749 0 1 1 1.06 1.06l-3.25 3.25a.749.749 0 0 1-1.06 0L4.22 6.78a.749.749 0 1 1 1.06-1.06l1.97 1.969Z"></path></svg>
                     <span data-i18n="btn_download">Download converter.exe</span>
                 </a>
                 <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop" class="btn btn-secondary" data-i18n="btn_source">View Source</a>
             </div>
+        </header>
+
+        <!-- Demo Section -->
+        <div class="demo-section">
+            <div class="demo-title" data-i18n="demo_process">Conversion Process</div>
+            <img src="./demo.gif" class="demo-gif" alt="Conversion Process" onerror="this.style.display='none'">
+            
+            <div class="demo-title" data-i18n="demo_result">Conversion Result</div>
+            <img src="./demo.png" class="demo-png" alt="Conversion Result" onerror="this.src='https://via.placeholder.com/800x400?text=demo.png+not+found';">
         </div>
 
-        <!-- 演示区 -->
-        <div class="container">
-            <h2 data-i18n="demo_title">Demo & Result</h2>
-            <!-- 请确保根目录有 demo.gif 和 demo.png -->
-            <img src="./demo.gif" class="demo-img" alt="Process" onerror="this.style.display='none'">
-            <img src="./demo.png" class="demo-img demo-small" alt="Result" onerror="this.src='https://via.placeholder.com/600x300?text=demo.png';">
+        <!-- Features -->
+        <div class="features">
+            <div class="feature-card">
+                <h3 data-i18n="feat1_title">🪄 Rename to Convert</h3>
+                <p data-i18n="feat1_desc">Rename converter.exe to png.exe, drop your images, and instantly get PNGs.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="feat2_title">🖱️ Drag and Drop</h3>
+                <p data-i18n="feat2_desc">No installation required. Drop files onto the EXE icon to batch process them in the same folder.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="feat3_title">🚀 Portable & Lightweight</h3>
+                <p data-i18n="feat3_desc">Single executable file. No registry writes, no background processes, works perfectly offline.</p>
+            </div>
+            <div class="feature-card">
+                <h3 data-i18n="feat4_title">🖼️ Wide Compatibility</h3>
+                <p data-i18n="feat4_desc">Supports mainstream formats including modern WebP and AVIF for extreme compression.</p>
+            </div>
         </div>
 
-        <!-- 特性区 -->
-        <div class="container">
-            <h2 data-i18n="features_title">Features</h2>
-            <ul>
-                <li data-i18n="feat1"><strong>Rename to convert:</strong> The EXE filename decides the output format.</li>
-                <li data-i18n="feat2"><strong>Drag and drop:</strong> Drop images onto the EXE icon to batch process.</li>
-                <li data-i18n="feat3"><strong>Portable & Lightweight:</strong> Single executable, no registry writes.</li>
-                <li data-i18n="feat4"><strong>Wide Compatibility:</strong> Supports WebP and AVIF for extreme compression.</li>
-            </ul>
-
+        <!-- Supported Formats -->
+        <div class="formats-section">
             <h2 data-i18n="formats_title">Supported Formats</h2>
             <div class="format-list">
                 <span class="format-tag">.png</span>
-                <span class="format-tag">.jpg</span>
+                <span class="format-tag">.jpg / .jpeg</span>
                 <span class="format-tag">.webp</span>
                 <span class="format-tag">.avif</span>
                 <span class="format-tag">.gif</span>
                 <span class="format-tag">.bmp</span>
-                <span class="format-tag">.tiff</span>
+                <span class="format-tag">.tiff / .tif</span>
             </div>
         </div>
-
-        <!-- 底部个人站导航（复刻你的模板） -->
-        <div class="container" style="text-align: center;">
-            <h2>CLS's Projects</h2>
-            <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:20px;">
-                <a href="https://clsshizhuoyu.github.io/" class="btn btn-secondary" style="padding: 8px 16px; font-size: 14px;">返回主站</a>
-                <a href="https://clsshizhuoyu.github.io/cn" class="btn btn-secondary" style="padding: 8px 16px; font-size: 14px;">Class Nine Club</a>
-                <a href="https://github.com/CLSshizhuoyu" class="btn btn-secondary" style="padding: 8px 16px; font-size: 14px;">GitHub 个人主页</a>
-            </div>
-        </div>
-
     </div>
 
-    <!-- 多语言脚本 -->
+    <!-- Footer -->
+    <footer>
+        <p>MIT License © 2026 CLSshizhuoyu</p>
+        <p>
+            <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop">GitHub</a> | 
+            <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases">Releases</a> |
+            <a href="https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/issues">Issues</a>
+        </p>
+    </footer>
+
+    <!-- JavaScript 多语言逻辑 -->
     <script>
+        // 定义语言字典
         const i18n = {
             en: {
-                nav_home: "🏠 Project Home",
                 subtitle: "Rename the EXE to choose the format. Drag & Drop. Done.",
                 btn_download: "Download converter.exe",
                 btn_source: "View Source",
-                demo_title: "Demo & Result",
-                features_title: "Features",
-                feat1: "<strong>Rename to convert:</strong> The EXE filename decides the output format.",
-                feat2: "<strong>Drag and drop:</strong> Drop images onto the EXE icon to batch process.",
-                feat3: "<strong>Portable & Lightweight:</strong> Single executable, no registry writes.",
-                feat4: "<strong>Wide Compatibility:</strong> Supports WebP and AVIF for extreme compression.",
+                demo_process: "Conversion Process",
+                demo_result: "Conversion Result",
+                feat1_title: "🪄 Rename to Convert",
+                feat1_desc: "Rename converter.exe to png.exe, drop your images, and instantly get PNGs.",
+                feat2_title: "🖱️ Drag and Drop",
+                feat2_desc: "No installation required. Drop files onto the EXE icon to batch process them in the same folder.",
+                feat3_title: "🚀 Portable & Lightweight",
+                feat3_desc: "Single executable file. No registry writes, no background processes, works perfectly offline.",
+                feat4_title: "🖼️ Wide Compatibility",
+                feat4_desc: "Supports mainstream formats including modern WebP and AVIF for extreme compression.",
                 formats_title: "Supported Formats"
             },
             zh: {
-                nav_home: "🏠 项目主页",
                 subtitle: "改名即转格式。拖拽图片，即刻转换。",
                 btn_download: "下载最新版 converter.exe",
                 btn_source: "查看源码",
-                demo_title: "使用演示与结果",
-                features_title: "核心特性",
-                feat1: "<strong>改名即转格式：</strong> exe 的文件名直接决定输出格式。",
-                feat2: "<strong>极简拖拽：</strong> 把图片拖到 exe 图标上即可批量处理。",
-                feat3: "<strong>轻量免安装：</strong> 单文件绿色版，不写注册表，断网可用。",
-                feat4: "<strong>格式全覆盖：</strong> 支持新一代 WebP 和 AVIF，压缩率极高。",
+                demo_process: "使用流程演示",
+                demo_result: "转换结果对比",
+                feat1_title: "🪄 改名即转格式",
+                feat1_desc: "把 converter.exe 改名为 png.exe，拖入图片，瞬间输出 PNG。",
+                feat2_title: "🖱️ 极简拖拽",
+                feat2_desc: "无需安装和配置，把文件拖到 exe 图标上即可批量处理，自动保存在原文件夹。",
+                feat3_title: "🚀 轻量免安装",
+                feat3_desc: "单文件绿色版，不写注册表，不捆绑任何后台进程，断网也能完美运行。",
+                feat4_title: "🖼️ 格式全覆盖",
+                feat4_desc: "支持主流图片格式互转，包括基于新一代算法的 WebP 和 AVIF，压缩率极高。",
                 formats_title: "支持的图片格式"
             }
         };
 
+        // 切换语言的核心函数
         function setLanguage(lang) {
+            // 1. 替换所有带有 data-i18n 属性的元素文本
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
                 if (i18n[lang] && i18n[lang][key]) {
-                    el.innerHTML = i18n[lang][key];
+                    // 如果包含代码标签(如 converter.exe)，保留原有 HTML 结构
+                    if (i18n[lang][key].includes('converter.exe') || i18n[lang][key].includes('png.exe')) {
+                        el.innerHTML = i18n[lang][key].replace(/`([^`]+)`/g, '<code>$1</code>');
+                    } else {
+                        el.innerText = i18n[lang][key];
+                    }
                 }
             });
 
+            // 2. 更新 HTML lang 属性（有利于 SEO）
             document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+            // 3. 更新按钮高亮状态
             document.getElementById('btn-en').classList.remove('active');
             document.getElementById('btn-zh').classList.remove('active');
             document.getElementById(`btn-${lang}`).classList.add('active');
+
+            // 4. 记录用户选择，下次打开自动使用
             localStorage.setItem('preferredLang', lang);
         }
 
+        // 页面加载时初始化语言
         document.addEventListener('DOMContentLoaded', () => {
+            // 优先读取本地存储，其次判断浏览器语言
             const savedLang = localStorage.getItem('preferredLang');
             const browserLang = navigator.language.startsWith('zh') ? 'zh' : 'en';
-            setLanguage(savedLang || browserLang);
+            const defaultLang = savedLang || browserLang;
+            
+            setLanguage(defaultLang);
         });
     </script>
 </body>
