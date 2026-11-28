@@ -57,7 +57,7 @@
 
 ## 下载与使用
 
-### 1. [下载 exe](https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases/download/v1.0/converter.exe)
+### 1. [下载 exe](https://github.com/CLSshizhuoyu/Convert_Rename_DragDrop/releases/latest/download/converter.exe)
 
 从以下位置下载 `converter.exe`：
 
