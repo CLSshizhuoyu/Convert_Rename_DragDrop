@@ -10,7 +10,14 @@
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 ---
+## 演示
+### 使用流程
+<img src="demo.gif" width="60%" alt="Conversion Process">
 
+### 转换结果
+<img src="demo.png" width="30%" alt="Conversion Result">
+
+---
 ## 这是什么？
 
 **Rename2Convert** 是一个 Windows 拖拽式图片格式转换器。
