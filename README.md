@@ -15,7 +15,7 @@
 <img src="demo.gif" width="60%" alt="Conversion Process">
 
 ### Result
-<img src="demo.png" width="60%" alt="Conversion Result">
+<img src="demo.png" width="30%" alt="Conversion Result">
 
 ---
 ## What is this?
