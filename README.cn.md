@@ -1,6 +1,6 @@
 [English](README.md) | **简体中文**
 
-# Rename2Convert
+# Convert_Rename_DragDrop
 
 > 把 `converter.exe` 改名为 `png.exe`，把图片拖上去，就在同目录得到 PNG。  
 > 改个名字，换种格式。支持常见图片格式，免安装、免命令行。
@@ -20,7 +20,7 @@
 ---
 ## 这是什么？
 
-**Rename2Convert** 是一个 Windows 拖拽式图片格式转换器。
+**Convert_Rename_DragDrop** 是一个 Windows 拖拽式图片格式转换器。
 
 它没有复杂的界面，也不需要输入命令。你只需要：
 
