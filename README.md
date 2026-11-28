@@ -18,6 +18,7 @@
 <img src="demo.png" width="30%" alt="Conversion Result">
 
 ---
+
 ## What is this?
 
 **Rename2Convert** is a drag-and-drop image format converter for Windows.
